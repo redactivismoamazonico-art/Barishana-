@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  /* Barishana Brand Colors */
+  --color-mural-green: #4e8a4a;
+  --color-mural-dark: #2d522a;
+  --color-frog-purple: #6c3b6f;
+  --color-frog-dark: #432045;
+  --color-psy-yellow: #e2be3c;
+  --color-wood-brown: #8b5a2b;
+  --color-wood-dark: #5c3a1a;
+
+  /* Neutrals & Surfaces */
+  --color-surface-dark: #121a12;
+  --color-surface-card: #182418;
+  --color-surface-bar: #1f1422;
+
+  /* Typography */
+  --font-marker: "Permanent Marker", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+/* Atmospheric mural background */
+.mural-bg {
+  background: linear-gradient(135deg, rgba(45, 82, 42, 0.94) 0%, rgba(67, 32, 69, 0.94) 100%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(226, 190, 60, 0.03) 0px,
+      rgba(226, 190, 60, 0.03) 20px,
+      transparent 20px,
+      transparent 40px
+    );
+}
+
+/* 7 Gallery Exhibition Frames */
+.art-frame {
+  border: 10px solid #8b5a2b;
+  box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.6), 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Custom Scrollbar for smooth reading without ugly bars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #152015;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #4e8a4a;
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #e2be3c;
+}
+
+/* Responsive spacing & smooth entry animations */
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-enter {
+  animation: viewFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .view-enter {
+    animation: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}

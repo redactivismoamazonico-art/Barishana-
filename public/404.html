@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Barishana | Redirigiendo...</title>
+    <script>
+      // Redirección para Single Page Apps en GitHub Pages
+      (function () {
+        var path = window.location.pathname;
+        var parts = path.split('/').filter(Boolean);
+        // Si la ruta contiene carta, galeria, arco o admin, redirigir vía hash
+        var lastPart = parts[parts.length - 1];
+        if (['carta', 'galeria', 'arco', 'admin', 'inicio'].indexOf(lastPart) !== -1) {
+          var base = parts.slice(0, parts.length - 1).join('/');
+          window.location.replace((base ? '/' + base : '') + '/#' + lastPart);
+        } else {
+          window.location.replace('/#inicio');
+        }
+      })();
+    </script>
+  </head>
+  <body style="background:#121a12;color:#f3f4f6;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;">
+    <p>Redirigiendo a Barishana...</p>
+  </body>
+</html>

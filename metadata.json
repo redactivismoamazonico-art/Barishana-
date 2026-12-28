@@ -1,0 +1,6 @@
+{
+  "name": "Barishana — ARCO & Self",
+  "description": "Plataforma digital de Barishana en Calle Napo 451, Iquitos: derechos ARCO (Ley N° 29733), términos de autogestión QR, carta digital con pedidos serializados, galería mural y control maestro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
